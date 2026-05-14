@@ -1,4 +1,6 @@
 ultralytics
-opencv-python
+opencv-python-headless
 streamlit
-inference-sdk
+numpy
+torch
+pillow

@@ -1,6 +1,5 @@
 import cv2
 from ultralytics import YOLO
-import winsound
 
 # ---------------- MODELS ----------------
 ppe_model = YOLO("runs/detect/ppe_fire_better/weights/best.pt") 
@@ -90,7 +89,5 @@ def detect_frame(frame):
                         cv2.FONT_HERSHEY_SIMPLEX, 1, (0,0,255), 3)
 
     # ---------------- SOUND ----------------
-    if alerts:
-        winsound.Beep(1000, 300)
 
     return annotated, list(set(alerts))

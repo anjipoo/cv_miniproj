@@ -3,7 +3,6 @@ dataset/
 dataset_small/
 raw_data/
 uploads/
-ppe_model.pt
 preprocessing.ipynb
 sample.jpeg
 temp.mp4
